@@ -43,7 +43,8 @@ export default function About() {
         </p>
         <div className="flex gap-4">
           <a
-            href=""
+            href="aset/Irham CV.pdf"
+            download
             className="px-8 py-3 bg-white text-black rounded-full font-medium hover:bg-purple-500 hover:text-white transition"
           >
             Download CV
